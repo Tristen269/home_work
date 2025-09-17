@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tristen Marshall Portfolio</title>
+  <style>
+    /* Make the whole page a grid */
+    body {
+      margin: 0;
+      display: grid;
+      grid-template-areas:
+        "header header"
+        "sidebar main"
+        "footer footer";
+      grid-template-columns: 250px 1fr; /* sidebar width + main takes rest */
+      grid-template-rows: auto 1fr auto;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      grid-area: header;
+      background: #333;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    nav {
+      grid-area: sidebar;
+      background: #444;
+      color: white;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0.5rem 0;
+    }
+
+    nav button {
+      margin-top: auto;
+      padding: 0.5rem;
+      background: #00bfff;
+      border: none;
+      color: white;
+      cursor: pointer;
+    }
+
+    main {
+      grid-area: main;
+      padding: 1rem;
+      background: #f9f9f9;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill {
+      background: #ddd;
+      padding: 8px 12px;
+      border-radius: 8px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 1rem;
+    }
+
+    .project-card {
+      background: white;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      padding: 1rem;
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      grid-area: footer;
+      background: #333;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tristen Marshall</h1>
+    <h2>Cyber Security Student</h2>
+  </header>
+
+  <nav>
+    <div>
+      <a href="#summary">Summary</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+    </div>
+    <button>Download Resume</button>
+  </nav>
+
+  <main>
+    <section id="summary">
+      <h3>Summary</h3>
+      <p>I’m currently a sophomore at Northern Arizona University (<a href="https://nau.edu/">NAU</a>), majoring in Cybersecurity. I have a strong interest in protecting digital systems, preventing cyber threats, and learning how technology can be secured to protect individuals and organizations. Outside of academics, I enjoy exploring new tools, experimenting with coding projects, and building my technical foundation step by step. My long-term goal is to work in cybersecurity fields such as penetration testing, digital forensics, or network defense.</p>
+    </section>
+
+    <section id="education">
+      <h3>Education</h3>
+      <table border="1" cellpadding="5">
+        <tr><th>School</th><th>Degree</th><th>Year</th></tr>
+        <tr><td>NAU</td><td>B.S. Cybersecurity</td><td>2028</td></tr>
+      </table>
+    </section>
+
+    <section id="skills" class="skills">
+      <h3>Skills</h3><br></section>
+      <div class="skill">Networking</div>
+      <div class="skill">Linux</div>
+      <div class="skill">Python</div>
+      <div class="skill">Cybersecurity Fundamentals</div>
+    </section>
+
+    <section id="projects" class="projects">
+      <div class="project-card">
+        <h4>Portfolio Website</h4>
+        <p>Designed with HTML, CSS Grid, and Flexbox.</p>
+      </div>
+      <div class="project-card">
+        <h4>Linux Security Script</h4>
+        <p>Automates basic security checks in Linux.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Contact: Tem269@nau.edu | NAU Email
+  </footer>
+</body>
+</html>
